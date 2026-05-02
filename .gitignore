@@ -1,0 +1,84 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node/npm/pnpm
+node_modules/
+.pnpm/
+.pnpm-store/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+package-lock.json
+.yarn*
+
+# Next.js / frontend build output
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/dist/
+frontend/build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pyvenv.cfg
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+*.egg
+
+# Python testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+coverage.xml
+coverage/
+
+# Virtual environments in subprojects
+backend/.venv/
+TradingAgents/.venv/
+
+# Runtime files
+logs/
+pids/
+runtime/
+
+# Local output directories
+eval_results/
+
+# IDE / editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Misc
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.DS_Store
+
+# System
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

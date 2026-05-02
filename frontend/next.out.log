@@ -1,0 +1,5 @@
+
+> mytradingagents-frontend@0.1.0 dev E:\开发\myProject\MyTradingAgents\frontend
+> next dev "--" "--hostname" "127.0.0.1" "--port" "3000"
+
+ ELIFECYCLE  Command failed with exit code 1.

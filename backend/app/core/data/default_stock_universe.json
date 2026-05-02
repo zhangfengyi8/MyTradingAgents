@@ -1,0 +1,13 @@
+[
+  { "ticker": "AAPL", "company_name": "Apple", "sector": "Technology" },
+  { "ticker": "MSFT", "company_name": "Microsoft", "sector": "Technology" },
+  { "ticker": "NVDA", "company_name": "NVIDIA", "sector": "Technology" },
+  { "ticker": "AMZN", "company_name": "Amazon", "sector": "Consumer Discretionary" },
+  { "ticker": "GOOGL", "company_name": "Alphabet", "sector": "Communication Services" },
+  { "ticker": "META", "company_name": "Meta", "sector": "Communication Services" },
+  { "ticker": "JPM", "company_name": "JPMorgan Chase", "sector": "Financials" },
+  { "ticker": "LLY", "company_name": "Eli Lilly", "sector": "Healthcare" },
+  { "ticker": "XOM", "company_name": "Exxon Mobil", "sector": "Energy" },
+  { "ticker": "COST", "company_name": "Costco", "sector": "Consumer Staples" }
+]
+
